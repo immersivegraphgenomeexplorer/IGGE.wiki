@@ -1,4 +1,4 @@
-# Project Antman wiki
+# IGGE wiki
 
 For installation instructions, [click here.](https://github.com/immersivegraphgenomeexplorer/IGGE/wiki/Installation)
 
