@@ -14,14 +14,14 @@ Put on the Oculus Quest headset and navigate to Library -> Unknown Sources. Sele
 
 [Download Oculus Link here.](https://www.oculus.com/setup/)
 
-Download the desktop executable from releases ([here](https://github.com/immersivegraphgenomeexplorer/releases)).
+Download the desktop executable from releases ([here](https://github.com/immersivegraphgenomeexplorer/IGGE/releases/tag/v1.0.1).
 
 Connect the Oculus Quest to your computer, allow Link inside the headset.
 
 Open the desktop executable and everything should work automatically.
 
 ## Desktop
-[Download IGGE_PC.zip from releases.](https://github.com/immersivegraphgenomeexplorer/releases)
+[Download IGGE_PC.zip from releases.](https://github.com/immersivegraphgenomeexplorer/IGGE/releases/tag/v1.0.1)
 
 Extract anywhere and run IGGE.exe.
 
